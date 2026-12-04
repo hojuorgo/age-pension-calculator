@@ -515,37 +515,38 @@
 
 <style>
   .contact-wrap{max-width:1000px;margin:0 auto;padding:8px 20px 28px;}
-  .contact-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 20px;text-align:center;}
-  .contact-card h4{font-size:1rem;font-weight:800;color:var(--primary);margin-bottom:4px;}
-  .contact-card p{font-size:0.84rem;color:var(--muted);margin-bottom:16px;}
-  .contact-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;}
-  .c-chip{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:210px;padding:10px 16px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--primary);font-size:0.88rem;font-weight:600;text-decoration:none;transition:border-color .15s,background .15s;}
-  .c-chip b{font-family:ui-monospace,monospace;font-weight:700;}
+  .contact-card{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 24px 10px;}
+  .contact-card h4{text-align:center;font-size:1.05rem;font-weight:800;color:var(--primary);margin-bottom:12px;}
+  .c-line{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid var(--border);}
+  .c-text{font-size:0.9rem;color:var(--primary);line-height:1.5;}
+  .c-chip{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-width:200px;padding:9px 16px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--primary);font-size:0.88rem;font-weight:700;text-decoration:none;transition:border-color .15s,background .15s;}
+  .c-chip.mono{font-family:ui-monospace,monospace;}
   a.c-chip:hover{border-color:var(--primary);background:#f8fafc;}
-  .c-chip.primary{background:var(--primary);color:#fff;border-color:var(--primary);min-width:430px;}
+  .c-chip.primary{background:var(--primary);color:#fff;border-color:var(--primary);}
   .c-chip.primary:hover{background:#1a4a7a;}
-  .c-label{font-size:0.75rem;color:var(--muted);font-weight:600;}
-  .c-chip.primary .c-label{color:rgba(255,255,255,.75);}
-  @media (max-width:520px){.c-chip,.c-chip.primary{min-width:100%;}}
+  @media (max-width:560px){.c-line{flex-direction:column;align-items:stretch;text-align:center;gap:10px;}.c-chip{min-width:0;}}
 </style>
 <div class="contact-wrap">
   <div class="contact-card">
-    <h4>문의하기</h4>
-    <p>문의사항·개선 아이디어는 카카오톡으로 편하게 연락 주세요</p>
-    <div class="contact-row">
-      <span class="c-chip"><span class="c-label">카톡 ID</span> <b>hojuicon</b></span>
-      <a class="c-chip" href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener"><span class="c-label">스레드</span> <b>@orgo_au</b></a>
+    <h4>문의 · 소통 채널</h4>
+    <div class="c-line">
+      <div class="c-text">문의사항·개선 아이디어는 카카오톡으로 편하게 연락 주세요</div>
+      <span class="c-chip mono">카톡 ID hojuicon</span>
     </div>
-    <div class="contact-row">
-      <a class="c-chip primary" href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener"><span class="c-label">오픈채팅</span> 오르고 배당투자 참여하기 →</a>
+    <div class="c-line">
+      <div class="c-text">50대 호주 은퇴자의 은퇴·배당 이야기는 스레드에서</div>
+      <a class="c-chip mono" href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener">@orgo_au →</a>
+    </div>
+    <div class="c-line">
+      <div class="c-text">함께 공부하는 오픈채팅방</div>
+      <a class="c-chip primary" href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener">오르고 배당투자 참여하기 →</a>
     </div>
   </div>
 </div>
 
 <footer>
-  <strong>ORGO 호주 노령연금 계산기</strong> — 50대 호주 은퇴자의 은퇴·배당 이야기는 <a href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">스레드 @orgo_au</a>에서<br/>
-  2026년 9월 20일 기준 Services Australia 공식 요율 적용 | 교육·참고용이며 개인 금융조언이 아닙니다 · 정확한 수령액은 Centrelink에 문의하세요<br/>
-  <span style="opacity:0.7;">문의·개선 제안: 카카오톡 hojuicon · 스레드 @orgo_au · <a href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener" style="color:inherit;">오픈채팅 오르고 배당투자</a></span>
+  <strong>ORGO 호주 노령연금 계산기</strong><br/>
+  2026년 9월 20일 기준 Services Australia 공식 요율 적용 | 교육·참고용이며 개인 금융조언이 아닙니다 · 정확한 수령액은 Centrelink에 문의하세요
 </footer>
 
 <script>
