@@ -513,20 +513,32 @@
   </div>
 </div>
 
-<div style="max-width:1000px;margin:0 auto;padding:4px 20px 14px;">
-  <div style="background:linear-gradient(135deg, var(--primary), #1a4a7a);border-radius:14px;padding:12px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;color:white;text-align:center;">
-    <div style="font-size:0.86rem;line-height:1.5;">
-      <b style="font-size:0.95rem;">💬 문의하기</b> — 문의사항·개선 아이디어는 카카오톡으로 편하게 연락 주세요 🙂
+<style>
+  .contact-wrap{max-width:1000px;margin:0 auto;padding:8px 20px 28px;}
+  .contact-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 20px;text-align:center;}
+  .contact-card h4{font-size:1rem;font-weight:800;color:var(--primary);margin-bottom:4px;}
+  .contact-card p{font-size:0.84rem;color:var(--muted);margin-bottom:16px;}
+  .contact-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;}
+  .c-chip{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:210px;padding:10px 16px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--primary);font-size:0.88rem;font-weight:600;text-decoration:none;transition:border-color .15s,background .15s;}
+  .c-chip b{font-family:ui-monospace,monospace;font-weight:700;}
+  a.c-chip:hover{border-color:var(--primary);background:#f8fafc;}
+  .c-chip.primary{background:var(--primary);color:#fff;border-color:var(--primary);min-width:430px;}
+  .c-chip.primary:hover{background:#1a4a7a;}
+  .c-label{font-size:0.75rem;color:var(--muted);font-weight:600;}
+  .c-chip.primary .c-label{color:rgba(255,255,255,.75);}
+  @media (max-width:520px){.c-chip,.c-chip.primary{min-width:100%;}}
+</style>
+<div class="contact-wrap">
+  <div class="contact-card">
+    <h4>문의하기</h4>
+    <p>문의사항·개선 아이디어는 카카오톡으로 편하게 연락 주세요</p>
+    <div class="contact-row">
+      <span class="c-chip"><span class="c-label">카톡 ID</span> <b>hojuicon</b></span>
+      <a class="c-chip" href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener"><span class="c-label">스레드</span> <b>@orgo_au</b></a>
     </div>
-    <div style="display:inline-flex;align-items:center;gap:6px;background:#FEE500;color:#3A1D1D;font-weight:800;border-radius:99px;padding:7px 16px;font-size:0.9rem;">
-      💛 카톡 ID · <span style="font-family:monospace;letter-spacing:0.5px;">hojuicon</span>
+    <div class="contact-row">
+      <a class="c-chip primary" href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener"><span class="c-label">오픈채팅</span> 오르고 배당투자 참여하기 →</a>
     </div>
-    <a href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#ffffff;color:#111111;font-weight:800;border-radius:99px;padding:7px 16px;font-size:0.9rem;text-decoration:none;">
-      🧵 스레드 · <span style="font-family:monospace;letter-spacing:0.5px;">@orgo_au</span>
-    </a>
-    <a href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#FEE500;color:#3A1D1D;font-weight:800;border-radius:99px;padding:7px 16px;font-size:0.9rem;text-decoration:none;">
-      💬 오픈채팅 · 오르고 배당투자
-    </a>
   </div>
 </div>
 
