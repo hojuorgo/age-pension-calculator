@@ -383,7 +383,7 @@
     <div class="calc-panel">
       <div class="calc-header">
         <div class="ch-icon">🏦</div>
-        <div><h2>호주 노령연금 계산기</h2><p>2026년 7월 기준 | Services Australia 공식 요율</p></div>
+        <div><h2>호주 노령연금 계산기</h2><p>2026년 9월 20일 기준 | Services Australia 공식 요율</p></div>
       </div>
       <div class="calc-body">
         <div class="form-grid" style="margin-bottom:18px;">
@@ -828,18 +828,18 @@
 
 <footer>
   <strong>호주 은퇴 재정 도구</strong> — 노령연금 · 포트폴리오 배당 · 인출 백테스트<br/>
-  2026년 7월 기준 Services Australia 공식 요율 적용 | 교육·참고용이며 개인 금융조언이 아닙니다 · 정확한 수령액은 Centrelink에 문의하세요<br/>
+  2026년 9월 20일 기준 Services Australia 공식 요율 적용 | 교육·참고용이며 개인 금융조언이 아닙니다 · 정확한 수령액은 Centrelink에 문의하세요<br/>
   <span style="opacity:0.7;">문의·개선 제안: 카카오톡 hojuicon</span>
 </footer>
 
 <script>
 // ===== 상수 =====
-// 2026년 7월 1일 기준 threshold. couple은 '부부 합산' 기준 (base/supplement/energy/taper 모두 합산값)
+// 2026년 9월 20일 기준 (지급률·자산 컷오프·디밍). 전액 자산한도·소득 프리존은 7월 1일 값 유지. couple은 '부부 합산' 기준 (base/supplement/energy/taper 모두 합산값)
 const RATES = {
-  single: { base:1100.30, supplement:86.50, energy:14.10, incomeFree:226, taper:0.50,
-            assetsOwner:333000, assetsNonOwner:600000, cutoffOwner:733500, cutoffNonOwner:1000500 },
-  couple: { base:1658.80, supplement:130.40, energy:21.20, incomeFree:396, taper:0.50,
-            assetsOwner:499000, assetsNonOwner:766000, cutoffOwner:1102500, cutoffNonOwner:1369500 }
+  single: { base:1135.40, supplement:88.20, energy:14.10, incomeFree:226, taper:0.50,
+            assetsOwner:333000, assetsNonOwner:600000, cutoffOwner:745750, cutoffNonOwner:1012750 },
+  couple: { base:1711.80, supplement:133.00, energy:21.20, incomeFree:396, taper:0.50,
+            assetsOwner:499000, assetsNonOwner:766000, cutoffOwner:1121000, cutoffNonOwner:1388000 }
 };
 
 // ===== 공통 유틸 =====
@@ -1108,7 +1108,7 @@ function calcDeeming(financialAssets, isCouple){
   const threshold = isCouple ? 110600 : 66800;
   const low = Math.min(financialAssets, threshold);
   const high = Math.max(0, financialAssets - threshold);
-  const annualDeeming = low * 0.0125 + high * 0.0325;
+  const annualDeeming = low * 0.0175 + high * 0.0375;
   return annualDeeming / 26; // per fortnight
 }
 
