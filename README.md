@@ -13,6 +13,7 @@
 
 - 문의·개선 아이디어: 카카오톡 ID `hojuicon`
 - 은퇴·배당 이야기: 스레드 [@orgo_au](https://www.threads.com/@orgo_au)
+- 오픈채팅: [오롯이오르고](https://open.kakao.com/o/pT51vbvi)
 
 ## 면책
 
