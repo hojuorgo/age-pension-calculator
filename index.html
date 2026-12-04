@@ -514,32 +514,30 @@
 </div>
 
 <style>
-  .contact-wrap{max-width:1000px;margin:0 auto;padding:8px 20px 28px;}
-  .contact-card{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px 24px 10px;}
-  .contact-card h4{text-align:center;font-size:1.05rem;font-weight:800;color:var(--primary);margin-bottom:12px;}
-  .c-line{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid var(--border);}
-  .c-text{font-size:0.9rem;color:var(--primary);line-height:1.5;}
-  .c-chip{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-width:200px;padding:9px 16px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--primary);font-size:0.88rem;font-weight:700;text-decoration:none;transition:border-color .15s,background .15s;}
-  .c-chip.mono{font-family:ui-monospace,monospace;}
-  a.c-chip:hover{border-color:var(--primary);background:#f8fafc;}
-  .c-chip.primary{background:var(--primary);color:#fff;border-color:var(--primary);}
-  .c-chip.primary:hover{background:#1a4a7a;}
-  @media (max-width:560px){.c-line{flex-direction:column;align-items:stretch;text-align:center;gap:10px;}.c-chip{min-width:0;}}
+  .contact-wrap{max-width:1000px;margin:0 auto;padding:4px 20px 22px;}
+  .contact-card{background:linear-gradient(135deg,var(--primary),#1a4a7a);border-radius:14px;padding:8px 20px;color:#fff;}
+  .c-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;}
+  .c-line+.c-line{border-top:1px solid rgba(255,255,255,.14);}
+  .c-text{font-size:0.86rem;line-height:1.45;color:rgba(255,255,255,.92);}
+  .c-btn{flex-shrink:0;width:190px;display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;border-radius:99px;background:#fff;color:var(--primary);font-size:0.84rem;font-weight:700;text-decoration:none;transition:transform .15s,background .15s;}
+  a.c-btn:hover{transform:translateY(-1px);background:#eef6ff;}
+  .c-btn.accent{background:var(--accent);color:#fff;}
+  a.c-btn.accent:hover{background:#00a383;}
+  @media (max-width:560px){.c-line{flex-direction:column;text-align:center;gap:8px;}.c-btn{width:100%;}}
 </style>
 <div class="contact-wrap">
   <div class="contact-card">
-    <h4>문의 · 소통 채널</h4>
     <div class="c-line">
       <div class="c-text">문의사항·개선 아이디어는 카카오톡으로 편하게 연락 주세요</div>
-      <span class="c-chip mono">카톡 ID hojuicon</span>
+      <span class="c-btn">카톡 ID hojuicon</span>
     </div>
     <div class="c-line">
       <div class="c-text">50대 호주 은퇴자의 은퇴·배당 이야기는 스레드에서</div>
-      <a class="c-chip mono" href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener">@orgo_au →</a>
+      <a class="c-btn" href="https://www.threads.com/@orgo_au" target="_blank" rel="noopener">스레드 @orgo_au →</a>
     </div>
     <div class="c-line">
       <div class="c-text">함께 공부하는 오픈채팅방</div>
-      <a class="c-chip primary" href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener">오르고 배당투자 참여하기 →</a>
+      <a class="c-btn accent" href="https://open.kakao.com/o/pT51vbvi" target="_blank" rel="noopener">오르고 배당투자 참여하기 →</a>
     </div>
   </div>
 </div>
